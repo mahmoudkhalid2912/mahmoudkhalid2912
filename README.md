@@ -39,7 +39,7 @@ Restaurant, menu and dish management built with .NET 9 and Clean Architecture.
 <!-- CODING-STATS:START -->
 | Platform | Public statistics |
 | :--- | :--- |
-| [LeetCode](https://leetcode.com/u/mahmoud_Khalid29/) | **143 solved** · Easy 73 · Medium 66 · Hard 4 |
+| [LeetCode](https://leetcode.com/u/mahmoud_Khalid29/) | **145 solved** · Easy 75 · Medium 66 · Hard 4 |
 | [Codeforces](https://codeforces.com/profile/mahmoud11A) | Rating **1096** · Best **1107** |
 
 Scheduled to refresh daily from public profiles.
