@@ -1,12 +1,12 @@
 {
   "leetcode": {
     "data": {
-      "All": 153,
-      "Easy": 83,
+      "All": 155,
+      "Easy": 85,
       "Medium": 66,
       "Hard": 4
     },
-    "updated_at": "2026-12-29 12:51",
+    "updated_at": "2026-12-30 12:01",
     "fetch_failed": false
   },
   "codeforces": {
@@ -14,7 +14,7 @@
       "rating": 1096,
       "max_rating": 1107
     },
-    "updated_at": "2026-12-29 12:51",
+    "updated_at": "2026-12-30 12:01",
     "fetch_failed": false
   }
 }
